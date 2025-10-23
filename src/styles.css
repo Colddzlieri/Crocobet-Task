@@ -1,1 +1,37 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+h1,h2,h3,p,b,a,li,span,th, td,button {
+    font-family: "Roboto", sans-serif;
+    color: white;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+app-header {
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 99999;
+}
+
+app-navigation {
+    position: sticky;
+    top: 70px;
+    background: #f9f9f9;
+    height: max-content;
+    z-index: 9999;
+}
+

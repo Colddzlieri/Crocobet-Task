@@ -1,0 +1,30 @@
+<button class="hamburger" (click)="toggleMenu()">
+  <i class="fa-solid fa-bars"></i>
+</button>
+
+<nav [class.active]="isMenuOpen">
+  <div class="menu">
+    <ul>
+      <li>
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+          <i class="fa-solid fa-house"></i> Home
+        </a>
+      </li>
+      <li>
+        <a routerLink="/users" routerLinkActive="active">
+          <i class="fa-solid fa-users"></i> Users
+        </a>
+      </li>
+      <li>
+        <a routerLink="/posts" routerLinkActive="active">
+          <i class="fa-solid fa-signs-post"></i> Posts
+        </a>
+      </li>
+      <li>
+        <a routerLink="/promotions" routerLinkActive="active">
+          <i class="fa-solid fa-gift"></i> Promotions
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>

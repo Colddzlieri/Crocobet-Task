@@ -1,0 +1,48 @@
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: #001E28;
+    border-top: 2px solid #072C38;
+    padding: 40px 0;
+    text-align: center;
+    color: rgb(180, 180, 180);
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    gap: 30px;
+}
+
+.footer-menu ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+footer span {
+    color: #1CAF4B;
+}
+
+.footer-menu ul li a {
+    color: rgb(160, 160, 160);
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-menu ul li a:hover,
+.footer-menu ul li a.active {
+    color: white;
+}
+
+.footer-bottom {
+    margin-top: 15px;
+    align-self: center;
+    font-size: 0.9rem;
+    color: #7a7a7a;
+}
+/* responsive */
+@media (max-width: 768px) {
+    footer {
+        flex-direction: column;
+    }
+}

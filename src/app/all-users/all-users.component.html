@@ -1,0 +1,25 @@
+<section class="users-cont">
+    <h2>Users</h2>
+    <!-- search by name phone or email -->
+    <input type="text" [(ngModel)]="searchTerm" placeholder="Search by name, email or phone number" class="search-input"/>
+    <table class="responsive-table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Surname</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Company</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let user of filteredUsers()">
+                <td data-label="Name">{{ getFirstName(user.name) }}</td>
+                <td data-label="Surname">{{ getLastName(user.name) }}</td>
+                <td data-label="Phone">{{ user.phone }}</td>
+                <td data-label="Email">{{ user.email }}</td>
+                <td data-label="Company">{{ user.company.name }}</td>
+            </tr>
+        </tbody>
+    </table>
+</section>

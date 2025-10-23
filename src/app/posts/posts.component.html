@@ -1,0 +1,19 @@
+<section class="one-user-posts">
+    <div class="posts-cont">
+        <div class="card" *ngFor="let post of filteredPosts">
+            <h3>{{ post.title }}</h3>
+            <p>{{ post.body }}</p>
+            <button class="details-btn" (click)="openPopup(post)">See More</button>
+        </div>
+    </div>
+</section>
+
+<!-- Popup Window -->
+
+<div class="popup-backdrop" *ngIf="selectedPost">
+    <div class="popup">
+        <h2>{{ selectedPost.title }}</h2>
+        <p>{{ selectedPost.body }}</p>
+        <button class="close-btn" (click)="closePopup()">Close </button>
+    </div>
+</div>

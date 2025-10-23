@@ -1,0 +1,159 @@
+:host {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #001E28;
+    padding: 120px 30px 120px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 85px;
+}
+.spinner-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.wheel-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 0 auto 20px;
+}
+
+.wheel {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 6px solid #333;
+    position: relative;
+    transition: transform 3s cubic-bezier(0.33, 1, 0.68, 1);
+    background: conic-gradient(
+        green 0deg 36deg,
+        rgb(49, 243, 49) 36deg 72deg,
+        green 72deg 108deg,
+        rgb(49, 243, 49) 108deg 144deg,
+        green 144deg 180deg,
+        rgb(49, 243, 49) 180deg 216deg,
+        green 216deg 252deg,
+        rgb(49, 243, 49) 252deg 288deg,
+        green 288deg 324deg,
+        rgb(49, 243, 49) 324deg 360deg
+        );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sector {
+    position: absolute;
+    width: 30%;
+    height: 50%;
+    top: 0;
+    left: 50%;
+    transform-origin: left bottom;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-weight: bold;
+    font-size: 18px;
+    color: #333;
+    padding-top: 15px;
+}
+
+.pointer {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 30px;
+    color: rgb(179, 20, 20);
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+.controls input {
+    width: 150px;
+    padding: 5px;
+    margin-right: 10px;
+}
+
+.controls button {
+    padding: 5px 10px;
+    background-color: #1CAF4B;
+    border: none;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+/*leader board*/
+
+.leaderboard-section {
+    background-color: #001E28;
+    border: 2px solid #072C38;
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.leaderboard-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: #1CAF4B;
+}
+
+.leaderboard-list {
+    display: flex;
+    flex-direction: column; 
+    gap: 10px;
+}
+
+.leaderboard-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #072C38;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.leaderboard-item:hover {
+    background: #0b3f52;
+    transform: scale(1.02);
+}
+
+.rank {
+    font-weight: bold;
+    color: gold;
+    width: 30px;
+}
+
+.name {
+    flex: 1;
+    text-align: left;
+    font-weight: 500;
+}
+
+.points {
+    color: #1CAF4B;
+    font-weight: bold;
+}
+
+/* responsive */
+
+@media (max-width: 768px) {
+    :host {
+        flex-direction: column;
+    }
+    .sector {
+        width: 50px;
+    }
+}

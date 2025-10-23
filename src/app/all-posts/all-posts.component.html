@@ -1,0 +1,20 @@
+<!-- all posts -->
+
+<section class="posts-cont">
+    <h2>Post lists</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Users</th>
+                <th>Post titles</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let post of posts">
+                <td>{{ getUserNameById(post.userId) }}</td>
+                <td>{{ post.title }}</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+  
